@@ -1,0 +1,6 @@
+{
+  "name": "ОРДО BARBER",
+  "description": "Премиальный барбершоп ОРДО BARBER в Бишкеке с онлайн-записью, личным кабинетом клиента, бонусной программой и портфолио мастеров.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
